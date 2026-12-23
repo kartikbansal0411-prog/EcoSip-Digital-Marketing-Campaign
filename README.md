@@ -98,4 +98,8 @@ EcoSip is a hypothetical brand created for an academic exercise. Product feature
 - `assets/` – campaign visual
 
 ## 14. Student details
-Add your name, programme, section, roll number and submission date here before submitting.
+Name: Kartik Bansal
+Programme: PGDM Marketing
+Section: D
+Roll Number: 926208
+Submission Date: 23 December 2026
